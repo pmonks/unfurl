@@ -22,8 +22,8 @@
                         "url": "https://github.com/dependency-check/DependencyCheck/"
         },
 
-        "end_time": "2026-11-24T12:36:25",
-                "start_time": "2026-11-24T12:36:25",
+        "end_time": "2026-12-01T19:18:51",
+                "start_time": "2026-12-01T19:18:51",
                 "status":  "success"  ,
                 "type": "dependency_scanning"
 

@@ -5,11 +5,11 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-24T12:36:14Z"
+                "timestamp": "2026-12-01T19:18:44Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-24T12:17:26Z"
+                "timestamp": "2026-12-01T19:17:16Z"
             }
         ]
 
@@ -17,7 +17,7 @@
     },
     "projectInfo": {
         "name": "com.github.pmonks\/unfurl 1.0.236-SNAPSHOT",
-        "reportDate": "2026-11-24T12:36:25.564738847Z",
+        "reportDate": "2026-12-01T19:18:51.721277882Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
