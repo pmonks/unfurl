@@ -5,11 +5,11 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-01T19:18:44Z"
+                "timestamp": "2026-12-08T13:19:46Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-01T19:17:16Z"
+                "timestamp": "2026-12-08T13:19:14Z"
             }
         ]
 
@@ -17,7 +17,7 @@
     },
     "projectInfo": {
         "name": "com.github.pmonks\/unfurl 1.0.236-SNAPSHOT",
-        "reportDate": "2026-12-01T19:18:51.721277882Z",
+        "reportDate": "2026-12-08T13:19:57.188730988Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -344,11 +344,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "clojure-1.12.7.jar",
-            "filePath": "\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.7\/clojure-1.12.7.jar"
-,"md5": "c88443bb5f4e617dccadb0f77ac3ac6f",
-            "sha1": "2470bf256615c8058cdf64ea1baf38f26823e5ac",
-            "sha256": "97dd1a679d96c426133b4e4b7d39ee1ad8c49ad7ef5c5d7aaf691b56e6af8f0a","description": "Clojure core environment and runtime library.","license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php"            ,"evidenceCollected": {
+            "fileName": "clojure-1.12.8.jar",
+            "filePath": "\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.8\/clojure-1.12.8.jar"
+,"md5": "aae8d14fdc75228bf8a94b0b44ae4cf6",
+            "sha1": "32c2ccb85e2c174b30d70472ee9486cf206143ba",
+            "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7","description": "Clojure core environment and runtime library.","license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -499,25 +499,25 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.12.7"
+                        "value": "1.12.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.12.7"
+                        "value": "1.12.8"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.clojure\/clojure@1.12.7"
+                        "id": "pkg:maven\/org.clojure\/clojure@1.12.8"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:clojure:clojure:1.12.7:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aclojure%3Aclojure%3A1.12.7%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:clojure:clojure:1.12.8:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aclojure%3Aclojure%3A1.12.8%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,

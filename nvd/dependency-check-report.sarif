@@ -323,8 +323,8 @@
           "npm": "This report may contain data retrieved from the the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
           "retirejs": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
           "ossindex": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
-            ,"NVD API Last Checked": "2026-12-01T19:18:44Z"
-            ,"NVD API Last Modified": "2026-12-01T19:17:16Z"
+            ,"NVD API Last Checked": "2026-12-08T13:19:46Z"
+            ,"NVD API Last Modified": "2026-12-08T13:19:14Z"
           }
         }
       },
@@ -365,15 +365,15 @@
              "text": "Clojure core environment and runtime library."
           },
           "location": {
-            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.7\/clojure-1.12.7.jar"
+            "uri": "file://\/home\/runner\/.m2\/repository\/org\/clojure\/clojure\/1.12.8\/clojure-1.12.8.jar"
           },
           "hashes": {
-            "md5": "c88443bb5f4e617dccadb0f77ac3ac6f",
-            "sha1": "2470bf256615c8058cdf64ea1baf38f26823e5ac",
-            "sha256": "97dd1a679d96c426133b4e4b7d39ee1ad8c49ad7ef5c5d7aaf691b56e6af8f0a"
+            "md5": "aae8d14fdc75228bf8a94b0b44ae4cf6",
+            "sha1": "32c2ccb85e2c174b30d70472ee9486cf206143ba",
+            "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7"
           },          "properties": {
-"license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php",                    "id3": "pkg:maven\/org.clojure\/clojure@1.12.7"
-,                    "vid2": "cpe:2.3:a:clojure:clojure:1.12.7:*:*:*:*:*:*:*"
+"license": "Eclipse Public License 1.0: http:\/\/opensource.org\/licenses\/eclipse-1.0.php",                    "id3": "pkg:maven\/org.clojure\/clojure@1.12.8"
+,                    "vid2": "cpe:2.3:a:clojure:clojure:1.12.8:*:*:*:*:*:*:*"
           }
         }
 ,{
