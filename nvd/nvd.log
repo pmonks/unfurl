@@ -1,234 +1,234 @@
 Downloading: nvd-clojure/nvd-clojure/maven-metadata.xml from clojars
 Downloading: nvd-clojure/nvd-clojure/5.3.0/nvd-clojure-5.3.0.pom from clojars
-Downloading: clansi/clansi/1.0.0/clansi-1.0.0.pom from clojars
-Downloading: org/owasp/dependency-check-core/12.2.0/dependency-check-core-12.2.0.pom from central
 Downloading: com/google/errorprone/error_prone_annotations/2.46.0/error_prone_annotations-2.46.0.pom from central
 Downloading: org/slf4j/slf4j-simple/2.0.17/slf4j-simple-2.0.17.pom from central
 Downloading: com/google/errorprone/error_prone_parent/2.46.0/error_prone_parent-2.46.0.pom from central
+Downloading: org/owasp/dependency-check-core/12.2.0/dependency-check-core-12.2.0.pom from central
+Downloading: clansi/clansi/1.0.0/clansi-1.0.0.pom from clojars
+Downloading: rm-hull/table/0.7.1/table-0.7.1.pom from clojars
 Downloading: org/owasp/dependency-check-parent/12.2.0/dependency-check-parent-12.2.0.pom from central
 Downloading: com/fasterxml/jackson/jackson-bom/2.20.1/jackson-bom-2.20.1.pom from central
 Downloading: com/fasterxml/jackson/jackson-parent/2.20/jackson-parent-2.20.pom from central
 Downloading: com/fasterxml/oss-parent/70/oss-parent-70.pom from central
-Downloading: io/github/jeremylong/open-vulnerability-clients/9.0.2/open-vulnerability-clients-9.0.2.pom from central
+Downloading: trptcolin/versioneer/0.2.0/versioneer-0.2.0.pom from clojars
 Downloading: org/anarres/jdiagnostics/jdiagnostics/1.0.7/jdiagnostics-1.0.7.pom from central
-Downloading: rm-hull/table/0.7.1/table-0.7.1.pom from clojars
+Downloading: io/github/jeremylong/open-vulnerability-clients/9.0.2/open-vulnerability-clients-9.0.2.pom from central
+Downloading: org/whitesource/pecoff4j/0.0.2.1/pecoff4j-0.0.2.1.pom from central
 Downloading: io/github/jeremylong/jcs3-slf4j/1.0.5/jcs3-slf4j-1.0.5.pom from central
 Downloading: org/apache/commons/commons-jcs3-core/3.2.1/commons-jcs3-core-3.2.1.pom from central
-Downloading: org/whitesource/pecoff4j/0.0.2.1/pecoff4j-0.0.2.1.pom from central
-Downloading: trptcolin/versioneer/0.2.0/versioneer-0.2.0.pom from clojars
 Downloading: com/github/package-url/packageurl-java/1.5.0/packageurl-java-1.5.0.pom from central
-Downloading: us/springett/cpe-parser/3.0.1/cpe-parser-3.0.1.pom from central
-Downloading: org/apache/commons/commons-jcs3/3.2.1/commons-jcs3-3.2.1.pom from central
 Downloading: org/semver4j/semver4j/5.8.0/semver4j-5.8.0.pom from central
+Downloading: org/apache/commons/commons-jcs3/3.2.1/commons-jcs3-3.2.1.pom from central
+Downloading: us/springett/cpe-parser/3.0.1/cpe-parser-3.0.1.pom from central
 Downloading: org/owasp/dependency-check-utils/12.2.0/dependency-check-utils-12.2.0.pom from central
+Downloading: org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.pom from central
 Downloading: org/assertj/assertj-bom/3.27.6/assertj-bom-3.27.6.pom from central
 Downloading: org/apache/commons/commons-parent/58/commons-parent-58.pom from central
-Downloading: org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.pom from central
 Downloading: org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.pom from central
+Downloading: commons-io/commons-io/2.21.0/commons-io-2.21.0.pom from central
 Downloading: org/junit/junit-bom/5.14.1/junit-bom-5.14.1.pom from central
 Downloading: org/apache/apache/29/apache-29.pom from central
-Downloading: commons-io/commons-io/2.21.0/commons-io-2.21.0.pom from central
-Downloading: org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom from central
 Downloading: org/apache/commons/commons-parent/72/commons-parent-72.pom from central
 Downloading: org/junit/junit-bom/5.9.3/junit-bom-5.9.3.pom from central
+Downloading: org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom from central
 Downloading: org/apache/commons/commons-parent/91/commons-parent-91.pom from central
-Downloading: org/apache/commons/commons-parent/92/commons-parent-92.pom from central
 Downloading: org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom from central
 Downloading: org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.pom from central
+Downloading: org/apache/commons/commons-dbcp2/2.14.0/commons-dbcp2-2.14.0.pom from central
+Downloading: org/apache/commons/commons-parent/92/commons-parent-92.pom from central
 Downloading: org/junit/junit-bom/5.13.4/junit-bom-5.13.4.pom from central
 Downloading: org/apache/commons/commons-parent/93/commons-parent-93.pom from central
-Downloading: org/apache/commons/commons-dbcp2/2.14.0/commons-dbcp2-2.14.0.pom from central
-Downloading: org/apache/lucene/lucene-analysis-common/9.12.3/lucene-analysis-common-9.12.3.pom from central
 Downloading: org/apache/lucene/lucene-core/9.12.3/lucene-core-9.12.3.pom from central
+Downloading: org/apache/lucene/lucene-analysis-common/9.12.3/lucene-analysis-common-9.12.3.pom from central
 Downloading: org/apache/lucene/lucene-queryparser/9.12.3/lucene-queryparser-9.12.3.pom from central
-Downloading: org/slf4j/jul-to-slf4j/1.7.36/jul-to-slf4j-1.7.36.pom from central
 Downloading: org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.pom from central
+Downloading: org/slf4j/jul-to-slf4j/1.7.36/jul-to-slf4j-1.7.36.pom from central
 Downloading: com/h2database/h2/2.4.240/h2-2.4.240.pom from central
-Downloading: org/eclipse/parsson/jakarta.json/1.1.7/jakarta.json-1.1.7.pom from central
 Downloading: org/apache/velocity/velocity-engine-parent/2.4.1/velocity-engine-parent-2.4.1.pom from central
 Downloading: com/fasterxml/jackson/core/jackson-databind/2.20.1/jackson-databind-2.20.1.pom from central
 Downloading: org/jsoup/jsoup/1.22.1/jsoup-1.22.1.pom from central
-Downloading: org/eclipse/parsson/parsson-bundles/1.1.7/parsson-bundles-1.1.7.pom from central
 Downloading: org/apache/velocity/velocity-master/7/velocity-master-7.pom from central
+Downloading: org/eclipse/parsson/jakarta.json/1.1.7/jakarta.json-1.1.7.pom from central
 Downloading: com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1/jackson-datatype-jsr310-2.20.1.pom from central
 Downloading: com/fasterxml/jackson/jackson-base/2.20.1/jackson-base-2.20.1.pom from central
-Downloading: org/eclipse/parsson/project/1.1.7/project-1.1.7.pom from central
 Downloading: com/fasterxml/jackson/module/jackson-module-blackbird/2.20.1/jackson-module-blackbird-2.20.1.pom from central
-Downloading: com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1/jackson-dataformat-yaml-2.20.1.pom from central
+Downloading: org/eclipse/parsson/parsson-bundles/1.1.7/parsson-bundles-1.1.7.pom from central
 Downloading: com/fasterxml/jackson/module/jackson-modules-java8/2.20.1/jackson-modules-java8-2.20.1.pom from central
-Downloading: org/eclipse/ee4j/project/1.0.9/project-1.0.9.pom from central
+Downloading: com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1/jackson-dataformat-yaml-2.20.1.pom from central
 Downloading: com/fasterxml/jackson/module/jackson-modules-base/2.20.1/jackson-modules-base-2.20.1.pom from central
-Downloading: com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.20.1/jackson-dataformats-text-2.20.1.pom from central
-Downloading: org/sonatype/ossindex/ossindex-service-client/1.8.2/ossindex-service-client-1.8.2.pom from central
 Downloading: com/h3xstream/retirejs/retirejs-core/3.0.4/retirejs-core-3.0.4.pom from central
-Downloading: com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.pom from central
-Downloading: org/sonatype/ossindex/ossindex-service/1.8.2/ossindex-service-1.8.2.pom from central
-Downloading: com/google/guava/guava-parent/33.5.0-jre/guava-parent-33.5.0-jre.pom from central
-Downloading: com/moandjiezana/toml/toml4j/0.7.2/toml4j-0.7.2.pom from central
+Downloading: org/eclipse/parsson/project/1.1.7/project-1.1.7.pom from central
+Downloading: org/sonatype/ossindex/ossindex-service-client/1.8.2/ossindex-service-client-1.8.2.pom from central
+Downloading: com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.20.1/jackson-dataformats-text-2.20.1.pom from central
 Downloading: com/h3xstream/retirejs/retirejs-root-pom/3.0.4/retirejs-root-pom-3.0.4.pom from central
-Downloading: commons-validator/commons-validator/1.10.1/commons-validator-1.10.1.pom from central
-Downloading: org/sonatype/buildsupport/public-parent/28/public-parent-28.pom from central
+Downloading: org/eclipse/ee4j/project/1.0.9/project-1.0.9.pom from central
+Downloading: org/sonatype/ossindex/ossindex-service/1.8.2/ossindex-service-1.8.2.pom from central
+Downloading: com/moandjiezana/toml/toml4j/0.7.2/toml4j-0.7.2.pom from central
+Downloading: com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.pom from central
 Downloading: com/hankcs/aho-corasick-double-array-trie/1.2.3/aho-corasick-double-array-trie-1.2.3.pom from central
+Downloading: org/sonatype/buildsupport/public-parent/28/public-parent-28.pom from central
+Downloading: com/google/guava/guava-parent/33.5.0-jre/guava-parent-33.5.0-jre.pom from central
+Downloading: commons-validator/commons-validator/1.10.1/commons-validator-1.10.1.pom from central
 Downloading: org/eclipse/packager/packager-rpm/0.21.0/packager-rpm-0.21.0.pom from central
-Downloading: org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.pom from central
 Downloading: org/sonatype/buildsupport/buildsupport/28/buildsupport-28.pom from central
+Downloading: org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.pom from central
 Downloading: org/apache/httpcomponents/client5/httpclient5/5.5.1/httpclient5-5.5.1.pom from central
-Downloading: org/apache/httpcomponents/core5/httpcore5-parent/5.3.6/httpcore5-parent-5.3.6.pom from central
-Downloading: org/eclipse/packager/packager/0.21.0/packager-0.21.0.pom from central
 Downloading: org/sonatype/ossindex/ossindex-service-bom/1.8.2/ossindex-service-bom-1.8.2.pom from central
+Downloading: org/apache/httpcomponents/core5/httpcore5-parent/5.3.6/httpcore5-parent-5.3.6.pom from central
 Downloading: org/apache/httpcomponents/client5/httpclient5-parent/5.5.1/httpclient5-parent-5.5.1.pom from central
 Downloading: org/apache/httpcomponents/httpcomponents-parent/13/httpcomponents-parent-13.pom from central
-Downloading: com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.pom from central
 Downloading: com/fasterxml/jackson/core/jackson-core/2.20.1/jackson-core-2.20.1.pom from central
 Downloading: org/apache/httpcomponents/httpcomponents-parent/14/httpcomponents-parent-14.pom from central
-Downloading: org/sonatype/goodies/package-url-java/1.2.0/package-url-java-1.2.0.pom from central
-Downloading: joda-time/joda-time/2.14.0/joda-time-2.14.0.pom from central
-Downloading: org/sonatype/ossindex/ossindex-service-api/1.8.2/ossindex-service-api-1.8.2.pom from central
-Downloading: org/sonatype/buildsupport/public-parent/13/public-parent-13.pom from central
-Downloading: com/esotericsoftware/minlog/1.3.1/minlog-1.3.1.pom from central
+Downloading: org/eclipse/packager/packager/0.21.0/packager-0.21.0.pom from central
+Downloading: com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.pom from central
 Downloading: org/junit/junit-bom/5.13.0/junit-bom-5.13.0.pom from central
-Downloading: org/apache/httpcomponents/client5/httpclient5-cache/5.5.1/httpclient5-cache-5.5.1.pom from central
+Downloading: joda-time/joda-time/2.14.0/joda-time-2.14.0.pom from central
+Downloading: org/sonatype/goodies/package-url-java/1.2.0/package-url-java-1.2.0.pom from central
+Downloading: org/sonatype/ossindex/ossindex-service-api/1.8.2/ossindex-service-api-1.8.2.pom from central
+Downloading: com/esotericsoftware/minlog/1.3.1/minlog-1.3.1.pom from central
+Downloading: org/sonatype/buildsupport/public-parent/13/public-parent-13.pom from central
 Downloading: com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.pom from central
+Downloading: org/apache/httpcomponents/client5/httpclient5-cache/5.5.1/httpclient5-cache-5.5.1.pom from central
+Downloading: com/samskivert/jmustache/1.16/jmustache-1.16.pom from central
 Downloading: org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom from central
 Downloading: org/sonatype/buildsupport/buildsupport/13/buildsupport-13.pom from central
-Downloading: com/samskivert/jmustache/1.16/jmustache-1.16.pom from central
-Downloading: org/apache/commons/commons-pool2/2.13.0/commons-pool2-2.13.0.pom from central
 Downloading: jakarta/transaction/jakarta.transaction-api/1.3.3/jakarta.transaction-api-1.3.3.pom from central
+Downloading: org/apache/commons/commons-pool2/2.13.0/commons-pool2-2.13.0.pom from central
 Downloading: commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.pom from central
 Downloading: org/apache/lucene/lucene-queries/9.12.3/lucene-queries-9.12.3.pom from central
 Downloading: org/eclipse/ee4j/project/1.0.5/project-1.0.5.pom from central
-Downloading: org/apache/lucene/lucene-sandbox/9.12.3/lucene-sandbox-9.12.3.pom from central
-Downloading: org/apache/commons/commons-parent/71/commons-parent-71.pom from central
 Downloading: org/yaml/snakeyaml/2.4/snakeyaml-2.4.pom from central
+Downloading: org/apache/commons/commons-parent/71/commons-parent-71.pom from central
+Downloading: org/apache/lucene/lucene-sandbox/9.12.3/lucene-sandbox-9.12.3.pom from central
 Downloading: com/github/spullara/mustache/java/compiler/0.9.6/compiler-0.9.6.pom from central
 Downloading: javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.pom from central
 Downloading: com/google/code/gson/gson/2.9.0/gson-2.9.0.pom from central
 Downloading: com/github/spullara/mustache/java/mustache.java/0.9.6/mustache.java-0.9.6.pom from central
 Downloading: com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom from central
-Downloading: javax/xml/bind/jaxb-api-parent/2.3.1/jaxb-api-parent-2.3.1.pom from central
 Downloading: com/google/code/gson/gson-parent/2.9.0/gson-parent-2.9.0.pom from central
-Downloading: com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom from central
 Downloading: com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom from central
+Downloading: javax/xml/bind/jaxb-api-parent/2.3.1/jaxb-api-parent-2.3.1.pom from central
+Downloading: com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom from central
 Downloading: com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.pom from central
-Downloading: org/eclipse/packager/packager-core/0.21.0/packager-core-0.21.0.pom from central
 Downloading: com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom from central
-Downloading: org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.pom from central
 Downloading: org/tukaani/xz/1.9/xz-1.9.pom from central
+Downloading: org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.pom from central
 Downloading: org/apache/lucene/lucene-facet/9.12.3/lucene-facet-9.12.3.pom from central
+Downloading: org/eclipse/packager/packager-core/0.21.0/packager-core-0.21.0.pom from central
 Downloading: javax/ws/rs/javax.ws.rs-api/2.0.1/javax.ws.rs-api-2.0.1.pom from central
 Downloading: org/bouncycastle/bcpg-jdk18on/1.78/bcpg-jdk18on-1.78.pom from central
 Downloading: org/bouncycastle/bcprov-jdk18on/1.78/bcprov-jdk18on-1.78.pom from central
 Downloading: joda-time/joda-time/2.14.0/joda-time-2.14.0.jar from central
+Downloading: org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar from central
 Downloading: com/fasterxml/jackson/module/jackson-module-blackbird/2.20.1/jackson-module-blackbird-2.20.1.jar from central
 Downloading: commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.jar from central
-Downloading: org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar from central
 Downloading: org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar from central
 Downloading: com/google/errorprone/error_prone_annotations/2.46.0/error_prone_annotations-2.46.0.jar from central
-Downloading: org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar from central
 Downloading: commons-validator/commons-validator/1.10.1/commons-validator-1.10.1.jar from central
+Downloading: org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar from central
 Downloading: com/esotericsoftware/minlog/1.3.1/minlog-1.3.1.jar from central
 Downloading: org/tukaani/xz/1.9/xz-1.9.jar from central
-Downloading: com/fasterxml/jackson/core/jackson-databind/2.20.1/jackson-databind-2.20.1.jar from central
 Downloading: org/bouncycastle/bcpg-jdk18on/1.78/bcpg-jdk18on-1.78.jar from central
+Downloading: com/fasterxml/jackson/core/jackson-databind/2.20.1/jackson-databind-2.20.1.jar from central
 Downloading: com/h3xstream/retirejs/retirejs-core/3.0.4/retirejs-core-3.0.4.jar from central
-Downloading: jakarta/transaction/jakarta.transaction-api/1.3.3/jakarta.transaction-api-1.3.3.jar from central
 Downloading: org/eclipse/packager/packager-rpm/0.21.0/packager-rpm-0.21.0.jar from central
+Downloading: jakarta/transaction/jakarta.transaction-api/1.3.3/jakarta.transaction-api-1.3.3.jar from central
 Downloading: org/apache/commons/commons-dbcp2/2.14.0/commons-dbcp2-2.14.0.jar from central
 Downloading: org/apache/commons/commons-pool2/2.13.0/commons-pool2-2.13.0.jar from central
 Downloading: com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1/jackson-dataformat-yaml-2.20.1.jar from central
-Downloading: org/anarres/jdiagnostics/jdiagnostics/1.0.7/jdiagnostics-1.0.7.jar from central
 Downloading: clansi/clansi/1.0.0/clansi-1.0.0.jar from clojars
-Downloading: org/apache/lucene/lucene-analysis-common/9.12.3/lucene-analysis-common-9.12.3.jar from central
-Downloading: com/hankcs/aho-corasick-double-array-trie/1.2.3/aho-corasick-double-array-trie-1.2.3.jar from central
+Downloading: org/anarres/jdiagnostics/jdiagnostics/1.0.7/jdiagnostics-1.0.7.jar from central
 Downloading: org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar from central
+Downloading: org/apache/lucene/lucene-analysis-common/9.12.3/lucene-analysis-common-9.12.3.jar from central
 Downloading: com/h2database/h2/2.4.240/h2-2.4.240.jar from central
 Downloading: org/apache/httpcomponents/client5/httpclient5-cache/5.5.1/httpclient5-cache-5.5.1.jar from central
+Downloading: com/hankcs/aho-corasick-double-array-trie/1.2.3/aho-corasick-double-array-trie-1.2.3.jar from central
 Downloading: com/samskivert/jmustache/1.16/jmustache-1.16.jar from central
-Downloading: commons-io/commons-io/2.21.0/commons-io-2.21.0.jar from central
-Downloading: org/owasp/dependency-check-core/12.2.0/dependency-check-core-12.2.0.jar from central
 Downloading: com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar from central
+Downloading: commons-io/commons-io/2.21.0/commons-io-2.21.0.jar from central
+Downloading: rm-hull/table/0.7.1/table-0.7.1.jar from clojars
+Downloading: org/owasp/dependency-check-core/12.2.0/dependency-check-core-12.2.0.jar from central
 Downloading: com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar from central
 Downloading: com/github/spullara/mustache/java/compiler/0.9.6/compiler-0.9.6.jar from central
+Downloading: org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.jar from central
 Downloading: com/fasterxml/jackson/core/jackson-core/2.20.1/jackson-core-2.20.1.jar from central
 Downloading: org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar from central
 Downloading: org/slf4j/jul-to-slf4j/1.7.36/jul-to-slf4j-1.7.36.jar from central
-Downloading: org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.jar from central
+Downloading: org/apache/lucene/lucene-facet/9.12.3/lucene-facet-9.12.3.jar from central
 Downloading: org/apache/commons/commons-jcs3-core/3.2.1/commons-jcs3-core-3.2.1.jar from central
 Downloading: org/owasp/dependency-check-utils/12.2.0/dependency-check-utils-12.2.0.jar from central
-Downloading: org/apache/lucene/lucene-facet/9.12.3/lucene-facet-9.12.3.jar from central
 Downloading: org/apache/lucene/lucene-core/9.12.3/lucene-core-9.12.3.jar from central
-Downloading: rm-hull/table/0.7.1/table-0.7.1.jar from clojars
 Downloading: org/semver4j/semver4j/5.8.0/semver4j-5.8.0.jar from central
 Downloading: org/slf4j/slf4j-simple/2.0.17/slf4j-simple-2.0.17.jar from central
 Downloading: org/apache/lucene/lucene-queryparser/9.12.3/lucene-queryparser-9.12.3.jar from central
 Downloading: org/bouncycastle/bcprov-jdk18on/1.78/bcprov-jdk18on-1.78.jar from central
 Downloading: org/eclipse/packager/packager-core/0.21.0/packager-core-0.21.0.jar from central
 Downloading: com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar from central
-Downloading: nvd-clojure/nvd-clojure/5.3.0/nvd-clojure-5.3.0.jar from clojars
 Downloading: org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar from central
-Downloading: org/apache/lucene/lucene-queries/9.12.3/lucene-queries-9.12.3.jar from central
 Downloading: us/springett/cpe-parser/3.0.1/cpe-parser-3.0.1.jar from central
+Downloading: nvd-clojure/nvd-clojure/5.3.0/nvd-clojure-5.3.0.jar from clojars
 Downloading: trptcolin/versioneer/0.2.0/versioneer-0.2.0.jar from clojars
-Downloading: com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar from central
 Downloading: com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar from central
+Downloading: org/apache/lucene/lucene-queries/9.12.3/lucene-queries-9.12.3.jar from central
 Downloading: org/sonatype/ossindex/ossindex-service-api/1.8.2/ossindex-service-api-1.8.2.jar from central
-Downloading: io/github/jeremylong/open-vulnerability-clients/9.0.2/open-vulnerability-clients-9.0.2.jar from central
 Downloading: com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar from central
+Downloading: io/github/jeremylong/open-vulnerability-clients/9.0.2/open-vulnerability-clients-9.0.2.jar from central
+Downloading: com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar from central
 Downloading: org/eclipse/parsson/jakarta.json/1.1.7/jakarta.json-1.1.7.jar from central
 Downloading: org/apache/lucene/lucene-sandbox/9.12.3/lucene-sandbox-9.12.3.jar from central
 Downloading: org/apache/httpcomponents/client5/httpclient5/5.5.1/httpclient5-5.5.1.jar from central
 Downloading: org/sonatype/ossindex/ossindex-service-client/1.8.2/ossindex-service-client-1.8.2.jar from central
-Downloading: org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.jar from central
 Downloading: org/jsoup/jsoup/1.22.1/jsoup-1.22.1.jar from central
-Downloading: org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar from central
 Downloading: io/github/jeremylong/jcs3-slf4j/1.0.5/jcs3-slf4j-1.0.5.jar from central
-Downloading: com/github/package-url/packageurl-java/1.5.0/packageurl-java-1.5.0.jar from central
+Downloading: org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.jar from central
 Downloading: com/moandjiezana/toml/toml4j/0.7.2/toml4j-0.7.2.jar from central
-Downloading: javax/ws/rs/javax.ws.rs-api/2.0.1/javax.ws.rs-api-2.0.1.jar from central
+Downloading: com/github/package-url/packageurl-java/1.5.0/packageurl-java-1.5.0.jar from central
+Downloading: org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar from central
 Downloading: org/sonatype/goodies/package-url-java/1.2.0/package-url-java-1.2.0.jar from central
-Downloading: javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar from central
+Downloading: javax/ws/rs/javax.ws.rs-api/2.0.1/javax.ws.rs-api-2.0.1.jar from central
 Downloading: org/whitesource/pecoff4j/0.0.2.1/pecoff4j-0.0.2.1.jar from central
+Downloading: javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar from central
 Downloading: com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1/jackson-datatype-jsr310-2.20.1.jar from central
 Downloading: com/google/code/gson/gson/2.9.0/gson-2.9.0.jar from central
-[2026-12-08 13:00:49.969] INFO nvd-clojure - User-provided config: {:delete-config? false, :group "com.github.pmonks", :name "unfurl", :version "1.0.236-SNAPSHOT", :nvd {:output-dir "../target/nvd"}}
-[2026-12-08 13:00:50.389] WARN NexusAnalyzer - Disabling Nexus analyzer - please specify the URL to a Nexus Server
-[2026-12-08 13:00:50.807] INFO Engine - Checking for updates
-[2026-12-08 13:00:53.268] INFO NvdApiDataSource - NVD API has 440,625 records in this update
-[2026-12-08 13:01:13.299] INFO NvdApiDataSource - Downloaded 10,000/440,625 (2%)
-[2026-12-08 13:01:37.107] INFO NvdApiDataSource - Downloaded 20,000/440,625 (5%)
-[2026-12-08 13:02:02.406] INFO NvdApiDataSource - Downloaded 30,000/440,625 (7%)
-[2026-12-08 13:02:27.594] INFO NvdApiDataSource - Downloaded 40,000/440,625 (9%)
-[2026-12-08 13:02:53.414] INFO NvdApiDataSource - Downloaded 50,000/440,625 (11%)
-[2026-12-08 13:03:17.147] INFO NvdApiDataSource - Downloaded 60,000/440,625 (14%)
-[2026-12-08 13:03:42.537] INFO NvdApiDataSource - Downloaded 70,000/440,625 (16%)
-[2026-12-08 13:04:06.945] INFO NvdApiDataSource - Downloaded 80,000/440,625 (18%)
-[2026-12-08 13:04:32.027] INFO NvdApiDataSource - Downloaded 90,000/440,625 (20%)
-[2026-12-08 13:04:57.386] INFO NvdApiDataSource - Downloaded 100,000/440,625 (23%)
-[2026-12-08 13:05:22.676] INFO NvdApiDataSource - Downloaded 110,000/440,625 (25%)
-[2026-12-08 13:05:46.938] INFO NvdApiDataSource - Downloaded 120,000/440,625 (27%)
-[2026-12-08 13:06:12.259] INFO NvdApiDataSource - Downloaded 130,000/440,625 (30%)
-[2026-12-08 13:06:37.662] INFO NvdApiDataSource - Downloaded 140,000/440,625 (32%)
-[2026-12-08 13:07:02.582] INFO NvdApiDataSource - Downloaded 150,000/440,625 (34%)
-[2026-12-08 13:07:28.040] INFO NvdApiDataSource - Downloaded 160,000/440,625 (36%)
-[2026-12-08 13:07:52.073] INFO NvdApiDataSource - Downloaded 170,000/440,625 (39%)
-[2026-12-08 13:08:17.482] INFO NvdApiDataSource - Downloaded 180,000/440,625 (41%)
-[2026-12-08 13:08:42.489] INFO NvdApiDataSource - Downloaded 190,000/440,625 (43%)
-[2026-12-08 13:09:07.862] INFO NvdApiDataSource - Downloaded 200,000/440,625 (45%)
-[2026-12-08 13:09:32.146] INFO NvdApiDataSource - Downloaded 210,000/440,625 (48%)
-[2026-12-08 13:09:57.578] INFO NvdApiDataSource - Downloaded 220,000/440,625 (50%)
-[2026-12-08 13:10:22.425] INFO NvdApiDataSource - Downloaded 230,000/440,625 (52%)
-[2026-12-08 13:10:47.783] INFO NvdApiDataSource - Downloaded 240,000/440,625 (54%)
-[2026-12-08 13:11:12.608] INFO NvdApiDataSource - Downloaded 250,000/440,625 (57%)
-[2026-12-08 13:11:37.530] INFO NvdApiDataSource - Downloaded 260,000/440,625 (59%)
-[2026-12-08 13:12:29.519] INFO NvdApiDataSource - Downloaded 270,000/440,625 (61%)
-[2026-12-08 13:12:54.261] INFO NvdApiDataSource - Downloaded 280,000/440,625 (64%)
-[2026-12-08 13:13:19.657] INFO NvdApiDataSource - Downloaded 290,000/440,625 (66%)
-[2026-12-08 13:13:44.492] INFO NvdApiDataSource - Downloaded 300,000/440,625 (68%)
-[2026-12-08 13:14:09.297] INFO NvdApiDataSource - Downloaded 310,000/440,625 (70%)
-[2026-12-08 13:14:34.067] INFO NvdApiDataSource - Downloaded 320,000/440,625 (73%)
-[2026-12-08 13:14:59.296] INFO NvdApiDataSource - Downloaded 330,000/440,625 (75%)
-[2026-12-08 13:15:24.129] INFO NvdApiDataSource - Downloaded 340,000/440,625 (77%)
-[2026-12-08 13:15:44.477] ERROR NvdApiProcessor - Failed to process CVE-2026-6785
+[2026-12-15 21:28:24.993] INFO nvd-clojure - User-provided config: {:delete-config? false, :group "com.github.pmonks", :name "unfurl", :version "1.0.236-SNAPSHOT", :nvd {:output-dir "../target/nvd"}}
+[2026-12-15 21:28:25.758] WARN NexusAnalyzer - Disabling Nexus analyzer - please specify the URL to a Nexus Server
+[2026-12-15 21:28:26.160] INFO Engine - Checking for updates
+[2026-12-15 21:28:27.556] INFO NvdApiDataSource - NVD API has 447,222 records in this update
+[2026-12-15 21:28:47.366] INFO NvdApiDataSource - Downloaded 10,000/447,222 (2%)
+[2026-12-15 21:29:12.457] INFO NvdApiDataSource - Downloaded 20,000/447,222 (4%)
+[2026-12-15 21:29:37.571] INFO NvdApiDataSource - Downloaded 30,000/447,222 (7%)
+[2026-12-15 21:30:02.441] INFO NvdApiDataSource - Downloaded 40,000/447,222 (9%)
+[2026-12-15 21:30:27.384] INFO NvdApiDataSource - Downloaded 50,000/447,222 (11%)
+[2026-12-15 21:30:52.296] INFO NvdApiDataSource - Downloaded 60,000/447,222 (13%)
+[2026-12-15 21:31:17.622] INFO NvdApiDataSource - Downloaded 70,000/447,222 (16%)
+[2026-12-15 21:31:42.821] INFO NvdApiDataSource - Downloaded 80,000/447,222 (18%)
+[2026-12-15 21:32:07.347] INFO NvdApiDataSource - Downloaded 90,000/447,222 (20%)
+[2026-12-15 21:32:32.505] INFO NvdApiDataSource - Downloaded 100,000/447,222 (22%)
+[2026-12-15 21:32:57.615] INFO NvdApiDataSource - Downloaded 110,000/447,222 (25%)
+[2026-12-15 21:33:22.221] INFO NvdApiDataSource - Downloaded 120,000/447,222 (27%)
+[2026-12-15 21:33:48.389] INFO NvdApiDataSource - Downloaded 130,000/447,222 (29%)
+[2026-12-15 21:34:13.065] INFO NvdApiDataSource - Downloaded 140,000/447,222 (31%)
+[2026-12-15 21:34:37.816] INFO NvdApiDataSource - Downloaded 150,000/447,222 (34%)
+[2026-12-15 21:35:05.047] INFO NvdApiDataSource - Downloaded 160,000/447,222 (36%)
+[2026-12-15 21:35:27.888] INFO NvdApiDataSource - Downloaded 170,000/447,222 (38%)
+[2026-12-15 21:35:53.105] INFO NvdApiDataSource - Downloaded 180,000/447,222 (40%)
+[2026-12-15 21:36:17.848] INFO NvdApiDataSource - Downloaded 190,000/447,222 (42%)
+[2026-12-15 21:36:43.022] INFO NvdApiDataSource - Downloaded 200,000/447,222 (45%)
+[2026-12-15 21:37:08.232] INFO NvdApiDataSource - Downloaded 210,000/447,222 (47%)
+[2026-12-15 21:37:32.911] INFO NvdApiDataSource - Downloaded 220,000/447,222 (49%)
+[2026-12-15 21:37:57.596] INFO NvdApiDataSource - Downloaded 230,000/447,222 (51%)
+[2026-12-15 21:38:23.260] INFO NvdApiDataSource - Downloaded 240,000/447,222 (54%)
+[2026-12-15 21:38:47.878] INFO NvdApiDataSource - Downloaded 250,000/447,222 (56%)
+[2026-12-15 21:39:13.084] INFO NvdApiDataSource - Downloaded 260,000/447,222 (58%)
+[2026-12-15 21:39:37.782] INFO NvdApiDataSource - Downloaded 270,000/447,222 (60%)
+[2026-12-15 21:40:02.846] INFO NvdApiDataSource - Downloaded 280,000/447,222 (63%)
+[2026-12-15 21:40:28.008] INFO NvdApiDataSource - Downloaded 290,000/447,222 (65%)
+[2026-12-15 21:40:53.200] INFO NvdApiDataSource - Downloaded 300,000/447,222 (67%)
+[2026-12-15 21:41:17.844] INFO NvdApiDataSource - Downloaded 310,000/447,222 (69%)
+[2026-12-15 21:41:45.996] INFO NvdApiDataSource - Downloaded 320,000/447,222 (72%)
+[2026-12-15 21:42:11.075] INFO NvdApiDataSource - Downloaded 330,000/447,222 (74%)
+[2026-12-15 21:42:36.229] INFO NvdApiDataSource - Downloaded 340,000/447,222 (76%)
+[2026-12-15 21:42:56.360] ERROR NvdApiProcessor - Failed to process CVE-2026-6785
 org.owasp.dependencycheck.data.nvdcve.DatabaseException: Error updating 'CVE-2026-6785'; Value too long for column "URL CHARACTER VARYING(1000)": "'https://bugzilla.mozilla.org/buglist.cgi?bug_id=1935995%2C1999158%2C2015952%2C2... (1585)"; SQL statement:
 INSERT INTO reference (cveid, name, url, source) VALUES (?, ?, ?, ?) [22001-240]
 	at org.owasp.dependencycheck.data.nvdcve.CveDB.updateVulnerability(CveDB.java:1104)
@@ -239,7 +239,7 @@ INSERT INTO reference (cveid, name, url, source) VALUES (?, ?, ?, ?) [22001-240]
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-[2026-12-08 13:15:44.479] ERROR NvdApiProcessor - Failed to process CVE-2026-6786
+[2026-12-15 21:42:56.363] ERROR NvdApiProcessor - Failed to process CVE-2026-6786
 org.owasp.dependencycheck.data.nvdcve.DatabaseException: Error updating 'CVE-2026-6786'; Value too long for column "URL CHARACTER VARYING(1000)": "'https://bugzilla.mozilla.org/buglist.cgi?bug_id=2010727%2C2019004%2C2019224%2C2... (1115)"; SQL statement:
 INSERT INTO reference (cveid, name, url, source) VALUES (?, ?, ?, ?) [22001-240]
 	at org.owasp.dependencycheck.data.nvdcve.CveDB.updateVulnerability(CveDB.java:1104)
@@ -250,243 +250,246 @@ INSERT INTO reference (cveid, name, url, source) VALUES (?, ?, ?, ?) [22001-240]
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
 	at java.base/java.lang.Thread.run(Thread.java:1474)
-[2026-12-08 13:15:49.589] INFO NvdApiDataSource - Downloaded 350,000/440,625 (79%)
-[2026-12-08 13:16:13.925] INFO NvdApiDataSource - Downloaded 360,000/440,625 (82%)
-[2026-12-08 13:16:39.143] INFO NvdApiDataSource - Downloaded 370,000/440,625 (84%)
-[2026-12-08 13:17:04.357] INFO NvdApiDataSource - Downloaded 380,000/440,625 (86%)
-[2026-12-08 13:17:29.488] INFO NvdApiDataSource - Downloaded 390,000/440,625 (89%)
-[2026-12-08 13:17:54.118] INFO NvdApiDataSource - Downloaded 400,000/440,625 (91%)
-[2026-12-08 13:18:19.226] INFO NvdApiDataSource - Downloaded 410,000/440,626 (93%)
-[2026-12-08 13:18:44.260] INFO NvdApiDataSource - Downloaded 420,000/440,626 (95%)
-[2026-12-08 13:19:16.849] INFO NvdApiDataSource - Downloaded 430,000/440,644 (98%)
-[2026-12-08 13:19:41.456] INFO NvdApiDataSource - Downloaded 440,000/440,652 (100%)
-[2026-12-08 13:19:46.517] INFO NvdApiDataSource - Downloaded 440,652/440,652 (100%)
-[2026-12-08 13:19:46.517] INFO NvdApiDataSource - Completed processing batch 1/221 (0%) in 1,392ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 2/221 (1%) in 1,044ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 3/221 (1%) in 917ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 4/221 (2%) in 878ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 5/221 (2%) in 914ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 6/221 (3%) in 589ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 7/221 (3%) in 540ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 8/221 (4%) in 628ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 9/221 (4%) in 601ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 10/221 (5%) in 741ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 11/221 (5%) in 505ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 12/221 (5%) in 554ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 13/221 (6%) in 511ms
-[2026-12-08 13:19:46.518] INFO NvdApiDataSource - Completed processing batch 14/221 (6%) in 554ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 15/221 (7%) in 983ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 16/221 (7%) in 650ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 17/221 (8%) in 750ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 18/221 (8%) in 683ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 19/221 (9%) in 847ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 20/221 (9%) in 856ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 21/221 (10%) in 900ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 22/221 (10%) in 1,044ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 23/221 (10%) in 1,757ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 24/221 (11%) in 1,895ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 25/221 (11%) in 1,511ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 26/221 (12%) in 1,226ms
-[2026-12-08 13:19:46.519] INFO NvdApiDataSource - Completed processing batch 27/221 (12%) in 1,273ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 28/221 (13%) in 1,923ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 29/221 (13%) in 1,238ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 30/221 (14%) in 902ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 31/221 (14%) in 1,358ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 32/221 (14%) in 812ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 33/221 (15%) in 824ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 34/221 (15%) in 733ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 35/221 (16%) in 806ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 36/221 (16%) in 598ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 37/221 (17%) in 1,349ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 38/221 (17%) in 658ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 39/221 (18%) in 950ms
-[2026-12-08 13:19:46.520] INFO NvdApiDataSource - Completed processing batch 40/221 (18%) in 825ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 41/221 (19%) in 493ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 42/221 (19%) in 413ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 43/221 (19%) in 1,071ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 44/221 (20%) in 93ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 45/221 (20%) in 125ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 46/221 (21%) in 453ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 47/221 (21%) in 649ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 48/221 (22%) in 564ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 49/221 (22%) in 448ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 50/221 (23%) in 336ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 51/221 (23%) in 1,174ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 52/221 (24%) in 215ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 53/221 (24%) in 343ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 54/221 (24%) in 381ms
-[2026-12-08 13:19:46.521] INFO NvdApiDataSource - Completed processing batch 55/221 (25%) in 409ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 56/221 (25%) in 441ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 57/221 (26%) in 357ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 58/221 (26%) in 1,272ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 59/221 (27%) in 352ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 60/221 (27%) in 285ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 61/221 (28%) in 328ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 62/221 (28%) in 388ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 63/221 (29%) in 352ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 64/221 (29%) in 1,007ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 65/221 (29%) in 364ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 66/221 (30%) in 442ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 67/221 (30%) in 353ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 68/221 (31%) in 327ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 69/221 (31%) in 379ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 70/221 (32%) in 374ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 71/221 (32%) in 343ms
-[2026-12-08 13:19:46.522] INFO NvdApiDataSource - Completed processing batch 72/221 (33%) in 330ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 73/221 (33%) in 328ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 74/221 (33%) in 378ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 75/221 (34%) in 304ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 76/221 (34%) in 364ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 77/221 (35%) in 316ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 78/221 (35%) in 318ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 79/221 (36%) in 323ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 80/221 (36%) in 410ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 81/221 (37%) in 364ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 82/221 (37%) in 397ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 83/221 (38%) in 341ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 84/221 (38%) in 416ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 85/221 (38%) in 297ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 86/221 (39%) in 568ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 87/221 (39%) in 388ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 88/221 (40%) in 339ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 89/221 (40%) in 257ms
-[2026-12-08 13:19:46.523] INFO NvdApiDataSource - Completed processing batch 90/221 (41%) in 365ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 91/221 (41%) in 358ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 92/221 (42%) in 401ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 93/221 (42%) in 444ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 94/221 (43%) in 336ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 95/221 (43%) in 364ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 96/221 (43%) in 358ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 97/221 (44%) in 295ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 98/221 (44%) in 450ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 99/221 (45%) in 311ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 100/221 (45%) in 390ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 101/221 (46%) in 278ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 102/221 (46%) in 269ms
-[2026-12-08 13:19:46.524] INFO NvdApiDataSource - Completed processing batch 103/221 (47%) in 291ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 104/221 (47%) in 1,185ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 105/221 (48%) in 285ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 106/221 (48%) in 289ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 107/221 (48%) in 348ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 108/221 (49%) in 293ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 109/221 (49%) in 346ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 110/221 (50%) in 336ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 111/221 (50%) in 359ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 112/221 (51%) in 331ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 113/221 (51%) in 300ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 114/221 (52%) in 336ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 115/221 (52%) in 343ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 116/221 (52%) in 376ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 117/221 (53%) in 1,314ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 118/221 (53%) in 317ms
-[2026-12-08 13:19:46.525] INFO NvdApiDataSource - Completed processing batch 119/221 (54%) in 344ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 120/221 (54%) in 339ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 121/221 (55%) in 293ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 122/221 (55%) in 224ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 123/221 (56%) in 214ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 124/221 (56%) in 171ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 125/221 (57%) in 202ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 126/221 (57%) in 237ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 127/221 (57%) in 275ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 128/221 (58%) in 263ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 129/221 (58%) in 639ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 130/221 (59%) in 294ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 131/221 (59%) in 282ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 132/221 (60%) in 246ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 133/221 (60%) in 264ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 134/221 (61%) in 296ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 135/221 (61%) in 247ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 136/221 (62%) in 181ms
-[2026-12-08 13:19:46.526] INFO NvdApiDataSource - Completed processing batch 137/221 (62%) in 158ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 138/221 (62%) in 169ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 139/221 (63%) in 202ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 140/221 (63%) in 233ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 141/221 (64%) in 282ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 142/221 (64%) in 197ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 143/221 (65%) in 229ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 144/221 (65%) in 178ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 145/221 (66%) in 201ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 146/221 (66%) in 172ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 147/221 (67%) in 221ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 148/221 (67%) in 203ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 149/221 (67%) in 236ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 150/221 (68%) in 198ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 151/221 (68%) in 229ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 152/221 (69%) in 184ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 153/221 (69%) in 210ms
-[2026-12-08 13:19:46.527] INFO NvdApiDataSource - Completed processing batch 154/221 (70%) in 258ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 155/221 (70%) in 205ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 156/221 (71%) in 177ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 157/221 (71%) in 226ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 158/221 (71%) in 191ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 159/221 (72%) in 182ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 160/221 (72%) in 228ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 161/221 (73%) in 168ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 162/221 (73%) in 213ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 163/221 (74%) in 131ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 164/221 (74%) in 255ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 165/221 (75%) in 164ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 166/221 (75%) in 247ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 167/221 (76%) in 150ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 168/221 (76%) in 270ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 169/221 (76%) in 301ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 170/221 (77%) in 246ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 171/221 (77%) in 259ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 172/221 (78%) in 252ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 173/221 (78%) in 201ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 174/221 (79%) in 216ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 175/221 (79%) in 207ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 176/221 (80%) in 270ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 177/221 (80%) in 151ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 178/221 (81%) in 142ms
-[2026-12-08 13:19:46.528] INFO NvdApiDataSource - Completed processing batch 179/221 (81%) in 176ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 180/221 (81%) in 197ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 181/221 (82%) in 129ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 182/221 (82%) in 148ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 183/221 (83%) in 152ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 184/221 (83%) in 188ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 185/221 (84%) in 218ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 186/221 (84%) in 122ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 187/221 (85%) in 135ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 188/221 (85%) in 171ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 189/221 (86%) in 98ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 190/221 (86%) in 130ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 191/221 (86%) in 144ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 192/221 (87%) in 104ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 193/221 (87%) in 131ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 194/221 (88%) in 109ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 195/221 (88%) in 186ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 196/221 (89%) in 71ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 197/221 (89%) in 146ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 198/221 (90%) in 72ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 199/221 (90%) in 127ms
-[2026-12-08 13:19:46.529] INFO NvdApiDataSource - Completed processing batch 200/221 (90%) in 100ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 201/221 (91%) in 106ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 202/221 (91%) in 112ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 203/221 (92%) in 65ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 204/221 (92%) in 131ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 205/221 (93%) in 104ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 206/221 (93%) in 163ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 207/221 (94%) in 91ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 208/221 (94%) in 56ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 209/221 (95%) in 68ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 210/221 (95%) in 81ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 211/221 (95%) in 81ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 212/221 (96%) in 90ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 213/221 (96%) in 67ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 214/221 (97%) in 64ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 215/221 (97%) in 59ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 216/221 (98%) in 54ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 217/221 (98%) in 56ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 218/221 (99%) in 53ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 219/221 (99%) in 52ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 220/221 (100%) in 43ms
-[2026-12-08 13:19:46.530] INFO NvdApiDataSource - Completed processing batch 221/221 (100%) in 19ms
-[2026-12-08 13:19:46.694] INFO KnownExploitedDataSource - Updating CISA Known Exploited Vulnerability list: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
-[2026-12-08 13:19:47.118] INFO CveDB - Begin database defrag
-[2026-12-08 13:19:52.895] INFO CveDB - End database defrag (5781 ms)
-[2026-12-08 13:19:52.917] INFO Engine - Check for updates complete (1142110 ms)
-[2026-12-08 13:19:53.054] INFO Engine - 
+[2026-12-15 21:43:00.955] INFO NvdApiDataSource - Downloaded 350,000/447,222 (78%)
+[2026-12-15 21:43:26.046] INFO NvdApiDataSource - Downloaded 360,000/447,222 (80%)
+[2026-12-15 21:43:50.560] INFO NvdApiDataSource - Downloaded 370,000/447,222 (83%)
+[2026-12-15 21:44:16.081] INFO NvdApiDataSource - Downloaded 380,000/447,222 (85%)
+[2026-12-15 21:44:41.120] INFO NvdApiDataSource - Downloaded 390,000/447,222 (87%)
+[2026-12-15 21:45:06.090] INFO NvdApiDataSource - Downloaded 400,000/447,222 (89%)
+[2026-12-15 21:45:31.087] INFO NvdApiDataSource - Downloaded 410,000/447,222 (92%)
+[2026-12-15 21:45:55.999] INFO NvdApiDataSource - Downloaded 420,000/447,222 (94%)
+[2026-12-15 21:46:20.935] INFO NvdApiDataSource - Downloaded 430,000/447,222 (96%)
+[2026-12-15 21:46:45.964] INFO NvdApiDataSource - Downloaded 440,000/447,222 (98%)
+[2026-12-15 21:47:05.766] INFO NvdApiDataSource - Downloaded 447,222/447,222 (100%)
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 1/224 (0%) in 1,137ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 2/224 (1%) in 814ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 3/224 (1%) in 655ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 4/224 (2%) in 607ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 5/224 (2%) in 944ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 6/224 (3%) in 444ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 7/224 (3%) in 410ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 8/224 (4%) in 452ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 9/224 (4%) in 412ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 10/224 (4%) in 474ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 11/224 (5%) in 392ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 12/224 (5%) in 442ms
+[2026-12-15 21:47:05.767] INFO NvdApiDataSource - Completed processing batch 13/224 (6%) in 408ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 14/224 (6%) in 485ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 15/224 (7%) in 436ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 16/224 (7%) in 563ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 17/224 (8%) in 563ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 18/224 (8%) in 512ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 19/224 (8%) in 659ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 20/224 (9%) in 599ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 21/224 (9%) in 636ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 22/224 (10%) in 897ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 23/224 (10%) in 861ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 24/224 (11%) in 1,774ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 25/224 (11%) in 754ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 26/224 (12%) in 849ms
+[2026-12-15 21:47:05.768] INFO NvdApiDataSource - Completed processing batch 27/224 (12%) in 802ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 28/224 (13%) in 1,682ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 29/224 (13%) in 771ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 30/224 (13%) in 642ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 31/224 (14%) in 1,426ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 32/224 (14%) in 808ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 33/224 (15%) in 406ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 34/224 (15%) in 427ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 35/224 (16%) in 1,060ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 36/224 (16%) in 725ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 37/224 (17%) in 382ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 38/224 (17%) in 720ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 39/224 (17%) in 451ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 40/224 (18%) in 381ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 41/224 (18%) in 495ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 42/224 (19%) in 388ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 43/224 (19%) in 381ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 44/224 (20%) in 71ms
+[2026-12-15 21:47:05.769] INFO NvdApiDataSource - Completed processing batch 45/224 (20%) in 115ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 46/224 (21%) in 350ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 47/224 (21%) in 829ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 48/224 (21%) in 423ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 49/224 (22%) in 318ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 50/224 (22%) in 246ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 51/224 (23%) in 270ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 52/224 (23%) in 194ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 53/224 (24%) in 269ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 54/224 (24%) in 459ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 55/224 (25%) in 312ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 56/224 (25%) in 317ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 57/224 (25%) in 256ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 58/224 (26%) in 303ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 59/224 (26%) in 286ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 60/224 (27%) in 245ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 61/224 (27%) in 261ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 62/224 (28%) in 309ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 63/224 (28%) in 691ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 64/224 (29%) in 329ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 65/224 (29%) in 266ms
+[2026-12-15 21:47:05.770] INFO NvdApiDataSource - Completed processing batch 66/224 (29%) in 285ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 67/224 (30%) in 251ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 68/224 (30%) in 253ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 69/224 (31%) in 277ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 70/224 (31%) in 337ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 71/224 (32%) in 265ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 72/224 (32%) in 272ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 73/224 (33%) in 270ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 74/224 (33%) in 283ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 75/224 (33%) in 282ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 76/224 (34%) in 320ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 77/224 (34%) in 260ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 78/224 (35%) in 226ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 79/224 (35%) in 245ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 80/224 (36%) in 301ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 81/224 (36%) in 265ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 82/224 (37%) in 284ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 83/224 (37%) in 252ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 84/224 (38%) in 368ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 85/224 (38%) in 257ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 86/224 (38%) in 259ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 87/224 (39%) in 295ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 88/224 (39%) in 251ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 89/224 (40%) in 187ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 90/224 (40%) in 299ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 91/224 (41%) in 247ms
+[2026-12-15 21:47:05.771] INFO NvdApiDataSource - Completed processing batch 92/224 (41%) in 252ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 93/224 (42%) in 376ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 94/224 (42%) in 263ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 95/224 (42%) in 261ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 96/224 (43%) in 261ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 97/224 (43%) in 223ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 98/224 (44%) in 242ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 99/224 (44%) in 230ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 100/224 (45%) in 350ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 101/224 (45%) in 232ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 102/224 (46%) in 193ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 103/224 (46%) in 605ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 104/224 (46%) in 286ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 105/224 (47%) in 236ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 106/224 (47%) in 230ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 107/224 (48%) in 269ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 108/224 (48%) in 220ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 109/224 (49%) in 276ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 110/224 (49%) in 241ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 111/224 (50%) in 283ms
+[2026-12-15 21:47:05.772] INFO NvdApiDataSource - Completed processing batch 112/224 (50%) in 268ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 113/224 (50%) in 174ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 114/224 (51%) in 253ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 115/224 (51%) in 272ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 116/224 (52%) in 288ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 117/224 (52%) in 235ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 118/224 (53%) in 237ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 119/224 (53%) in 265ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 120/224 (54%) in 254ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 121/224 (54%) in 229ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 122/224 (54%) in 219ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 123/224 (55%) in 158ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 124/224 (55%) in 124ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 125/224 (56%) in 152ms
+[2026-12-15 21:47:05.773] INFO NvdApiDataSource - Completed processing batch 126/224 (56%) in 129ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 127/224 (57%) in 172ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 128/224 (57%) in 225ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 129/224 (58%) in 176ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 130/224 (58%) in 188ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 131/224 (58%) in 193ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 132/224 (59%) in 205ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 133/224 (59%) in 191ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 134/224 (60%) in 191ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 135/224 (60%) in 1,031ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 136/224 (61%) in 129ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 137/224 (61%) in 114ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 138/224 (62%) in 123ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 139/224 (62%) in 134ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 140/224 (63%) in 212ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 141/224 (63%) in 175ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 142/224 (63%) in 111ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 143/224 (64%) in 158ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 144/224 (64%) in 167ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 145/224 (65%) in 164ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 146/224 (65%) in 121ms
+[2026-12-15 21:47:05.774] INFO NvdApiDataSource - Completed processing batch 147/224 (66%) in 161ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 148/224 (66%) in 166ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 149/224 (67%) in 150ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 150/224 (67%) in 133ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 151/224 (67%) in 166ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 152/224 (68%) in 134ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 153/224 (68%) in 193ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 154/224 (69%) in 933ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 155/224 (69%) in 124ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 156/224 (70%) in 173ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 157/224 (70%) in 168ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 158/224 (71%) in 162ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 159/224 (71%) in 130ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 160/224 (71%) in 773ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 161/224 (72%) in 147ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 162/224 (72%) in 162ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 163/224 (73%) in 108ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 164/224 (73%) in 203ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 165/224 (74%) in 114ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 166/224 (74%) in 182ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 167/224 (75%) in 134ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 168/224 (75%) in 189ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 169/224 (75%) in 222ms
+[2026-12-15 21:47:05.775] INFO NvdApiDataSource - Completed processing batch 170/224 (76%) in 167ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 171/224 (76%) in 179ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 172/224 (77%) in 191ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 173/224 (77%) in 136ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 174/224 (78%) in 162ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 175/224 (78%) in 174ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 176/224 (79%) in 174ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 177/224 (79%) in 103ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 178/224 (79%) in 94ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 179/224 (80%) in 124ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 180/224 (80%) in 107ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 181/224 (81%) in 125ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 182/224 (81%) in 97ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 183/224 (82%) in 89ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 184/224 (82%) in 164ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 185/224 (83%) in 125ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 186/224 (83%) in 111ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 187/224 (83%) in 83ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 188/224 (84%) in 101ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 189/224 (84%) in 68ms
+[2026-12-15 21:47:05.776] INFO NvdApiDataSource - Completed processing batch 190/224 (85%) in 90ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 191/224 (85%) in 108ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 192/224 (86%) in 76ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 193/224 (86%) in 107ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 194/224 (87%) in 74ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 195/224 (87%) in 141ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 196/224 (88%) in 51ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 197/224 (88%) in 116ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 198/224 (88%) in 51ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 199/224 (89%) in 76ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 200/224 (89%) in 67ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 201/224 (90%) in 53ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 202/224 (90%) in 117ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 203/224 (91%) in 46ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 204/224 (91%) in 94ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 205/224 (92%) in 54ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 206/224 (92%) in 110ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 207/224 (92%) in 71ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 208/224 (93%) in 41ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 209/224 (93%) in 51ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 210/224 (94%) in 62ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 211/224 (94%) in 58ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 212/224 (95%) in 73ms
+[2026-12-15 21:47:05.777] INFO NvdApiDataSource - Completed processing batch 213/224 (95%) in 50ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 214/224 (96%) in 50ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 215/224 (96%) in 53ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 216/224 (96%) in 50ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 217/224 (97%) in 42ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 218/224 (97%) in 46ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 219/224 (98%) in 46ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 220/224 (98%) in 84ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 221/224 (99%) in 40ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 222/224 (99%) in 51ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 223/224 (100%) in 47ms
+[2026-12-15 21:47:05.778] INFO NvdApiDataSource - Completed processing batch 224/224 (100%) in 23ms
+[2026-12-15 21:47:05.995] INFO KnownExploitedDataSource - Updating CISA Known Exploited Vulnerability list: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+[2026-12-15 21:47:06.345] INFO CveDB - Begin database defrag
+[2026-12-15 21:47:11.407] INFO CveDB - End database defrag (5066 ms)
+[2026-12-15 21:47:11.425] INFO Engine - Check for updates complete (1125264 ms)
+[2026-12-15 21:47:11.527] INFO Engine - 
 
 Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.
 
@@ -495,36 +498,36 @@ Dependency-Check is an open source tool performing a best effort analysis of 3rd
    False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html
 
 
-[2026-12-08 13:19:53.055] INFO Engine - Analysis Started
-[2026-12-08 13:19:53.330] INFO Engine - Finished Archive Analyzer (0 seconds)
-[2026-12-08 13:19:53.337] INFO Engine - Finished File Name Analyzer (0 seconds)
-[2026-12-08 13:19:53.744] INFO Engine - Finished Jar Analyzer (0 seconds)
-[2026-12-08 13:19:53.746] INFO Engine - Finished Central Analyzer (0 seconds)
-[2026-12-08 13:19:53.748] INFO Engine - Finished Dependency Merging Analyzer (0 seconds)
-[2026-12-08 13:19:54.187] INFO Engine - Finished Hint Analyzer (0 seconds)
-[2026-12-08 13:19:54.189] INFO Engine - Finished Version Filter Analyzer (0 seconds)
+[2026-12-15 21:47:11.527] INFO Engine - Analysis Started
+[2026-12-15 21:47:11.732] INFO Engine - Finished Archive Analyzer (0 seconds)
+[2026-12-15 21:47:11.740] INFO Engine - Finished File Name Analyzer (0 seconds)
+[2026-12-15 21:47:12.140] INFO Engine - Finished Jar Analyzer (0 seconds)
+[2026-12-15 21:47:12.143] INFO Engine - Finished Central Analyzer (0 seconds)
+[2026-12-15 21:47:12.144] INFO Engine - Finished Dependency Merging Analyzer (0 seconds)
+[2026-12-15 21:47:12.364] INFO Engine - Finished Hint Analyzer (0 seconds)
+[2026-12-15 21:47:12.366] INFO Engine - Finished Version Filter Analyzer (0 seconds)
 WARNING: A restricted method in java.lang.foreign.Linker has been called
 WARNING: java.lang.foreign.Linker::downcallHandle has been called by org.apache.lucene.store.PosixNativeAccess in an unnamed module (file:/home/runner/.m2/repository/org/apache/lucene/lucene-core/9.12.3/lucene-core-9.12.3.jar)
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-[2026-12-08 13:19:54.613] INFO MemorySegmentIndexInputProvider - Using MemorySegmentIndexInput and native madvise support with Java 21 or later; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
-[2026-12-08 13:19:54.670] WARN VectorizationProvider - You are running with Java 23 or later. To make full use of the Vector API, please update Apache Lucene.
-[2026-12-08 13:19:55.992] INFO CPEAnalyzer - Created CPE Index (1 seconds)
-[2026-12-08 13:19:57.048] INFO Engine - Finished CPE Analyzer (2 seconds)
-[2026-12-08 13:19:57.051] INFO Engine - Finished False Positive Analyzer (0 seconds)
-[2026-12-08 13:19:57.072] INFO Engine - Finished NVD CVE Analyzer (0 seconds)
-[2026-12-08 13:19:57.072] WARN OssIndexAnalyzer - Disabling OSS Index analyzer due to missing user/password credentials. Authentication is now required: https://ossindex.sonatype.org/doc/auth-required
-[2026-12-08 13:19:57.080] INFO Engine - Finished Vulnerability Suppression Analyzer (0 seconds)
-[2026-12-08 13:19:57.110] INFO Engine - Finished Known Exploited Vulnerability Analyzer (0 seconds)
-[2026-12-08 13:19:57.119] INFO Engine - Finished Dependency Bundling Analyzer (0 seconds)
-[2026-12-08 13:19:57.120] INFO Engine - Finished Unused Suppression Rule Analyzer (0 seconds)
-[2026-12-08 13:19:57.155] INFO Engine - Analysis Complete (4 seconds)
-[2026-12-08 13:19:57.191] INFO ReportGenerator - Writing XML report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.xml
-[2026-12-08 13:19:57.360] INFO ReportGenerator - Writing HTML report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.html
-[2026-12-08 13:19:57.548] INFO ReportGenerator - Writing JSON report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.json
-[2026-12-08 13:19:57.610] INFO ReportGenerator - Writing CSV report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.csv
-[2026-12-08 13:19:57.617] INFO ReportGenerator - Writing SARIF report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.sarif
-[2026-12-08 13:19:57.631] INFO ReportGenerator - Writing JENKINS report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-jenkins.html
-[2026-12-08 13:19:57.658] INFO ReportGenerator - Writing JUNIT report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-junit.xml
-[2026-12-08 13:19:57.671] INFO ReportGenerator - Writing GITLAB report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-gitlab.json
+[2026-12-15 21:47:12.711] INFO MemorySegmentIndexInputProvider - Using MemorySegmentIndexInput and native madvise support with Java 21 or later; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
+[2026-12-15 21:47:12.772] WARN VectorizationProvider - You are running with Java 23 or later. To make full use of the Vector API, please update Apache Lucene.
+[2026-12-15 21:47:13.838] INFO CPEAnalyzer - Created CPE Index (1 seconds)
+[2026-12-15 21:47:14.528] INFO Engine - Finished CPE Analyzer (2 seconds)
+[2026-12-15 21:47:14.530] INFO Engine - Finished False Positive Analyzer (0 seconds)
+[2026-12-15 21:47:14.545] INFO Engine - Finished NVD CVE Analyzer (0 seconds)
+[2026-12-15 21:47:14.546] WARN OssIndexAnalyzer - Disabling OSS Index analyzer due to missing user/password credentials. Authentication is now required: https://ossindex.sonatype.org/doc/auth-required
+[2026-12-15 21:47:14.554] INFO Engine - Finished Vulnerability Suppression Analyzer (0 seconds)
+[2026-12-15 21:47:14.567] INFO Engine - Finished Known Exploited Vulnerability Analyzer (0 seconds)
+[2026-12-15 21:47:14.572] INFO Engine - Finished Dependency Bundling Analyzer (0 seconds)
+[2026-12-15 21:47:14.573] INFO Engine - Finished Unused Suppression Rule Analyzer (0 seconds)
+[2026-12-15 21:47:14.611] INFO Engine - Analysis Complete (3 seconds)
+[2026-12-15 21:47:14.640] INFO ReportGenerator - Writing XML report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.xml
+[2026-12-15 21:47:14.774] INFO ReportGenerator - Writing HTML report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.html
+[2026-12-15 21:47:14.902] INFO ReportGenerator - Writing JSON report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.json
+[2026-12-15 21:47:14.943] INFO ReportGenerator - Writing CSV report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.csv
+[2026-12-15 21:47:14.948] INFO ReportGenerator - Writing SARIF report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-report.sarif
+[2026-12-15 21:47:14.961] INFO ReportGenerator - Writing JENKINS report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-jenkins.html
+[2026-12-15 21:47:14.980] INFO ReportGenerator - Writing JUNIT report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-junit.xml
+[2026-12-15 21:47:14.991] INFO ReportGenerator - Writing GITLAB report to: /home/runner/work/unfurl/unfurl/.nvd/../target/nvd/dependency-check-gitlab.json
