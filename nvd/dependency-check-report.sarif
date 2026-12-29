@@ -323,8 +323,8 @@
           "npm": "This report may contain data retrieved from the the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
           "retirejs": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
           "ossindex": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
-            ,"NVD API Last Checked": "2026-12-22T09:04:22Z"
-            ,"NVD API Last Modified": "2026-12-22T08:19:04Z"
+            ,"NVD API Last Checked": "2026-12-29T09:44:13Z"
+            ,"NVD API Last Modified": "2026-12-29T09:18:05Z"
           }
         }
       },
